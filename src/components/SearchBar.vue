@@ -2,7 +2,7 @@
 	<header class="search-header">
 		<div class="search-bar">
 			<div class="logo-container">
-				<img src="src/assets/logo.png" alt="Wisata App" class="logo" />
+				<img src="../assets/logo.png" alt="Wisata App" class="logo" />
 			</div>
 
 			<!-- Destination -->
@@ -214,7 +214,8 @@
 			closeMenus() {
 				this.activeMenu = null
 			},
-			setDateRange([start, end]) {
+			setDateRange(range) {
+				const [start, end] = range || []
 				this.form.checkin = start?.toISOString().split('T')[0] || ''
 				this.form.checkout = end?.toISOString().split('T')[0] || ''
 				this.closeMenus()
